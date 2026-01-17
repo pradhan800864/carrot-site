@@ -1,3 +1,0 @@
-module.exports=[84178,a=>{a.v({className:"outfit_8778cd42-module__wRojWG__className",variable:"outfit_8778cd42-module__wRojWG__variable"})},16536,a=>{"use strict";var b=a.i(21729),c=a.i(84178);let d={className:c.default.className,style:{fontFamily:"'Outfit', 'Outfit Fallback'",fontStyle:"normal"}};function e({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{className:`${d.variable} antialiased`,children:a})})}null!=c.default.variable&&(d.variable=c.default.variable),a.s(["default",()=>e,"metadata",0,{title:"Carrot Juice | Future of Freshness",description:"Premium cold-pressed carrot juice. Pure sunshine in a bottle."}],16536)}];
-
-//# sourceMappingURL=%5Broot-of-the-server%5D__10e98dc2._.js.map
