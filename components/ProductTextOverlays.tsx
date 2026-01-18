@@ -22,8 +22,8 @@ export default function ProductTextOverlays() {
     const section3Opacity = useTransform(scrollYProgress, [0.5, 0.6, 0.7], [0, 1, 0]);
     const section3Y = useTransform(scrollYProgress, [0.5, 0.6, 0.7], [50, 0, -50]);
 
-    const section4Opacity = useTransform(scrollYProgress, [0.75, 0.85, 1], [0, 1, 1]);
-    const section4Scale = useTransform(scrollYProgress, [0.75, 1], [0.9, 1]);
+    const section4Opacity = useTransform(scrollYProgress, [0.9, 1], [0, 1]);
+    const section4Scale = useTransform(scrollYProgress, [0.9, 1], [0.9, 1]);
 
     return (
         <div ref={containerRef} className="absolute top-0 left-0 w-full h-full pointer-events-none z-30">
@@ -76,9 +76,9 @@ export default function ProductTextOverlays() {
             {/* Section 4 */}
             <motion.div
                 style={{ opacity: section4Opacity, scale: section4Scale }}
-                className="sticky top-0 h-screen flex flex-col items-center justify-end pb-40 text-center px-4"
+                className="sticky top-0 h-screen flex flex-col items-center justify-center text-center px-4"
             >
-                <h2 className="text-6xl md:text-9xl font-black text-transparent bg-clip-text bg-gradient-to-t from-orange-600 to-orange-400 mb-6 tracking-tighter">
+                <h2 className="text-6xl md:text-9xl font-black text-white drop-shadow-2xl mb-6 tracking-tighter">
                     {product.section4.title}
                 </h2>
             </motion.div>
